@@ -1,6 +1,6 @@
 ## Hi, I'm Kaitlyn 👋
 
-CS @ Columbia Engineering ('28). I build **LLM agents** and the **tooling that makes AI agents reliable, cheap, and safe to ship with**. Most of my code is written by agents working inside the guardrails, CI gates, and review loops I design.
+CS @ Columbia Engineering ('28). I'm a software engineer focused on AI: I build **LLM agents** and the systems around them (retrieval, guardrails, evals, CI), and I do lower-level systems work in C++ too. I also use AI coding agents heavily, with my own specs, reviews, and CI gates keeping their work to my standards.
 
 **Focus:** agent design · RAG · guardrails · LLM evaluation · local inference · agentic CI/CD
 
