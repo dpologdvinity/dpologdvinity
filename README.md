@@ -23,4 +23,4 @@ CS @ Columbia Engineering ('28). I'm a software engineer focused on AI: I build 
 
 **Coursework:** NLP · Designing LLM Agents · Applied Machine Learning · Artificial Intelligence · Deep Learning for Computer Vision
 
-🌐 [kaitlynbassford.netlify.app](https://kaitlynbassford.netlify.app/)
+🌐 [kaitlynbassford.netlify.app](https://kaitlynbassford.netlify.app/) · 📄 [CV](https://kaitlynbassford.netlify.app/cv) ([PDF](https://kaitlynbassford.netlify.app/Kaitlyn_Bassford_CV.pdf))
